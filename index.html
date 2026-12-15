@@ -1,229 +1,270 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Hovertec Solutions | Think Beyond. Build Tomorrow.</title>
+<title>Hovertec Solutions | Innovation & Technology</title>
 
-    <meta name="description" content="Exploring technology, engineering and innovation for a smarter and more sustainable future.">
+<meta name="description" content="Hovertec Solutions explores technology, engineering and innovation for a smarter future.">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        html {
-            scroll-behavior: smooth;
-        }
+html {
+    scroll-behavior: smooth;
+}
 
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            background: #080d18;
-            color: #ffffff;
-            line-height: 1.6;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #080d18;
+    color: white;
+    line-height: 1.7;
+}
 
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 25px 8%;
-            border-bottom: 1px solid #18253b;
-            background: #080d18;
-        }
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #080d18;
+    border-bottom: 1px solid #1c3454;
+}
 
-        .logo {
-            font-size: 23px;
-            font-weight: bold;
-            letter-spacing: 2px;
-        }
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
 
-        .logo span {
-            color: #168cff;
-        }
+.logo span {
+    color: #168cff;
+}
 
-        nav a {
-            color: #c4cede;
-            text-decoration: none;
-            margin-left: 25px;
-            font-size: 14px;
-            transition: 0.3s;
-        }
+nav a {
+    color: #c4cede;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
 
-        nav a:hover {
-            color: #168cff;
-        }
+nav a:hover {
+    color: #168cff;
+}
 
-        .hero {
-            min-height: 620px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 80px 20px;
-            background:
-                radial-gradient(ellipse at center, #102b50 0%, #080d18 65%);
-        }
+.hero {
+    min-height: 580px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+    background: radial-gradient(ellipse at center, #102b50, #080d18 70%);
+}
 
-        .hero-label {
-            color: #168cff;
-            letter-spacing: 5px;
-            font-size: 13px;
-            margin-bottom: 25px;
-        }
+.label {
+    color: #168cff;
+    letter-spacing: 5px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
 
-        .hero h1 {
-            font-size: clamp(42px, 8vw, 82px);
-            letter-spacing: 5px;
-            line-height: 1.1;
-            margin-bottom: 25px;
-        }
+.hero h1 {
+    font-size: clamp(38px, 7vw, 75px);
+    line-height: 1.2;
+}
 
-        .hero h1 span {
-            color: #168cff;
-        }
+.hero h1 span,
+.section-title span {
+    color: #168cff;
+}
 
-        .hero h2 {
-            font-size: 21px;
-            color: #b7c8df;
-            font-weight: normal;
-            margin-bottom: 20px;
-        }
+.hero h2 {
+    color: #b7c8df;
+    font-weight: normal;
+    margin: 20px 0;
+}
 
-        .hero p {
-            max-width: 650px;
-            color: #91a4bd;
-            font-size: 16px;
-            margin-bottom: 35px;
-        }
+.hero p {
+    max-width: 650px;
+    color: #91a4bd;
+    margin-bottom: 30px;
+}
 
-        .button {
-            display: inline-block;
-            padding: 14px 32px;
-            background: #087cf0;
-            color: white;
-            text-decoration: none;
-            font-weight: bold;
-            border-radius: 4px;
-            transition: 0.3s;
-        }
+.button {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #087cf0;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
 
-        .button:hover {
-            background: #39a4ff;
-            transform: translateY(-3px);
-        }
+.button:hover {
+    background: #39a4ff;
+}
 
-        section {
-            padding: 90px 8%;
-            text-align: center;
-        }
+section {
+    padding: 85px 8%;
+    text-align: center;
+}
 
-        .section-title {
-            font-size: 34px;
-            margin-bottom: 20px;
-        }
+.section-title {
+    font-size: 34px;
+    margin-bottom: 25px;
+}
 
-        .section-title span {
-            color: #168cff;
-        }
+.intro {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    color: #9aabc1;
+}
 
-        .section-intro {
-            max-width: 700px;
-            margin: 0 auto 45px;
-            color: #9aabc1;
-        }
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
 
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 25px;
-        }
+.card {
+    background: #101a2b;
+    border: 1px solid #1c3454;
+    padding: 35px 25px;
+    border-radius: 8px;
+}
 
-        .card {
-            background: #101a2b;
-            border: 1px solid #1c3454;
-            padding: 35px 25px;
-            border-radius: 8px;
-            transition: 0.3s;
-        }
+.card:hover {
+    border-color: #168cff;
+}
 
-        .card:hover {
-            border-color: #168cff;
-            transform: translateY(-5px);
-        }
+.card h3 {
+    margin: 15px 0;
+}
 
-        .card .icon {
-            font-size: 38px;
-            margin-bottom: 20px;
-        }
+.card p {
+    color: #91a4bd;
+    font-size: 14px;
+}
 
-        .card h3 {
-            color: #ffffff;
-            margin-bottom: 15px;
-        }
+.icon {
+    font-size: 38px;
+}
 
-        .card p {
-            color: #91a4bd;
-            font-size: 14px;
-        }
+.mission {
+    background: #0c1422;
+}
 
-        .mission {
-            background: #0c1422;
-        }
+.mission p {
+    max-width: 850px;
+    margin: auto;
+    color: #aabbd0;
+    font-size: 17px;
+}
 
-        .mission-text {
-            max-width: 850px;
-            margin: auto;
-            color: #aabbd0;
-            font-size: 18px;
-        }
+/* FOUNDER SECTION */
 
-        .contact {
-            background: #080d18;
-        }
+.founder {
+    background: #080d18;
+}
 
-        footer {
-            text-align: center;
-            padding: 30px 15px;
-            border-top: 1px solid #18253b;
-            color: #74869e;
-            font-size: 13px;
-        }
+.founder-container {
+    max-width: 1050px;
+    margin: 40px auto 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    text-align: left;
+}
 
-        footer span {
-            color: #168cff;
-        }
+.founder-image {
+    width: 340px;
+    height: 420px;
+    object-fit: cover;
+    object-position: center 30%;
+    border-radius: 10px;
+    border: 2px solid #168cff;
+    box-shadow: 0 0 35px rgba(22,140,255,0.2);
+}
 
-        @media (max-width: 700px) {
-            header {
-                flex-direction: column;
-                gap: 20px;
-            }
+.founder-info {
+    max-width: 480px;
+}
 
-            nav {
-                display: flex;
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 15px;
-            }
+.founder-label {
+    color: #168cff;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
 
-            nav a {
-                margin: 0;
-            }
+.founder-info h3 {
+    font-size: 38px;
+    margin: 15px 0 5px;
+}
 
-            .hero {
-                min-height: 500px;
-            }
+.founder-role {
+    color: #168cff;
+    margin-bottom: 25px;
+}
 
-            section {
-                padding: 65px 6%;
-            }
-        }
-    </style>
+.founder-info p {
+    color: #aabbd0;
+    margin-bottom: 20px;
+}
+
+.contact {
+    background: #0c1422;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #18253b;
+    color: #74869e;
+    font-size: 13px;
+}
+
+footer span {
+    color: #168cff;
+}
+
+@media(max-width: 750px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .founder-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .founder-image {
+        width: min(100%, 340px);
+        height: 400px;
+    }
+}
+</style>
 </head>
 
 <body>
@@ -235,96 +276,153 @@
         <a href="#home">Home</a>
         <a href="#technology">Technology</a>
         <a href="#innovation">Innovation</a>
-        <a href="#mission">Our Mission</a>
-        <a href="#contact">Contact</a>
+        <a href="#mission">Mission</a>
+        <a href="#founder">Founder</a>
     </nav>
 </header>
 
 <main>
 
-    <section class="hero" id="home">
-        <div class="hero-label">TECHNOLOGY · ENGINEERING · INNOVATION</div>
+<section class="hero" id="home">
 
-        <h1>HOVERTEC <span>SOLUTIONS</span></h1>
+    <div class="label">TECHNOLOGY · ENGINEERING · INNOVATION</div>
 
-        <h2>Think Beyond. Build Tomorrow.</h2>
+    <h1>HOVERTEC <span>SOLUTIONS</span></h1>
 
-        <p>
-            Exploring technology, engineering and innovative ideas
-            to create a smarter, more efficient and sustainable future.
-        </p>
+    <h2>Think Beyond. Build Tomorrow.</h2>
 
-        <a href="#technology" class="button">EXPLORE OUR WORLD</a>
-    </section>
+    <p>
+        Exploring technology, engineering and innovative ideas
+        to create a smarter, more efficient and sustainable future.
+    </p>
 
-    <section id="technology">
-        <h2 class="section-title">OUR <span>FOCUS</span></h2>
+    <a href="#technology" class="button">EXPLORE OUR WORLD</a>
 
-        <p class="section-intro">
-            Discover the technologies and ideas shaping tomorrow.
-        </p>
+</section>
 
-        <div class="cards">
+<section id="technology">
 
-            <div class="card">
-                <div class="icon">⚙️</div>
-                <h3>Technology</h3>
-                <p>
-                    Exploring modern technology, digital tools
-                    and practical technological solutions.
-                </p>
+    <h2 class="section-title">OUR <span>FOCUS</span></h2>
+
+    <p class="intro">
+        Discover the technologies and ideas shaping tomorrow.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">⚙️</div>
+            <h3>Technology</h3>
+            <p>
+                Exploring modern technology, digital tools
+                and practical technological solutions.
+            </p>
+        </div>
+
+        <div class="card" id="innovation">
+            <div class="icon">🚀</div>
+            <h3>Innovation</h3>
+            <p>
+                Discovering new ideas, inventions and
+                opportunities for future development.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚡</div>
+            <h3>Engineering</h3>
+            <p>
+                Exploring engineering, energy systems
+                and sustainable technical possibilities.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="mission" id="mission">
+
+    <h2 class="section-title">OUR <span>MISSION</span></h2>
+
+    <p>
+        Our mission is to explore, develop and share innovative
+        technological solutions that make everyday life better,
+        more efficient and more sustainable.
+
+        <br><br>
+
+        We believe technology should not only serve progress,
+        but also create opportunities for people and communities
+        around the world.
+
+        <br><br>
+
+        Through research, innovation and collaboration,
+        we aim to connect ideas with practical solutions.
+    </p>
+
+</section>
+
+<section class="founder" id="founder">
+
+    <h2 class="section-title">THE <span>FOUNDER</span></h2>
+
+    <div class="founder-container">
+
+        <img
+            src="founder.png"
+            alt="Andreas Hover - Founder of Hovertec Solutions"
+            class="founder-image"
+        >
+
+        <div class="founder-info">
+
+            <div class="founder-label">
+                FOUNDER & VISIONARY
             </div>
 
-            <div class="card" id="innovation">
-                <div class="icon">🚀</div>
-                <h3>Innovation</h3>
-                <p>
-                    Discovering new ideas, inventions and
-                    opportunities for future development.
-                </p>
+            <h3>Andreas Hover</h3>
+
+            <div class="founder-role">
+                Founder of Hovertec Solutions
             </div>
 
-            <div class="card">
-                <div class="icon">⚡</div>
-                <h3>Engineering</h3>
-                <p>
-                    Exploring engineering, energy systems
-                    and sustainable technical possibilities.
-                </p>
-            </div>
+            <p>
+                Driven by curiosity, inspired by innovation
+                and committed to building a better tomorrow.
+            </p>
+
+            <p>
+                My vision is to explore technology,
+                discover new possibilities and turn
+                creative ideas into practical solutions.
+            </p>
+
+            <p>
+                I believe that innovation starts with
+                asking questions and having the courage
+                to explore beyond existing boundaries.
+            </p>
 
         </div>
-    </section>
 
-    <section class="mission" id="mission">
-        <h2 class="section-title">OUR <span>MISSION</span></h2>
+    </div>
 
-        <p class="mission-text">
-            Our mission is to explore, develop and share innovative
-            technological solutions that make everyday life better,
-            more efficient and more sustainable.
+</section>
 
-            <br><br>
+<section class="contact" id="contact">
 
-            We believe technology should not only serve progress,
-            but also create opportunities for people and communities
-            around the world.
+    <h2 class="section-title">
+        THE FUTURE STARTS <span>HERE</span>
+    </h2>
 
-            <br><br>
+    <p class="intro">
+        Great ideas begin with curiosity.
+        Let's explore what technology can make possible.
+    </p>
 
-            Through research, innovation and collaboration,
-            we aim to connect ideas with practical solutions.
-        </p>
-    </section>
-
-    <section class="contact" id="contact">
-        <h2 class="section-title">THE FUTURE STARTS <span>HERE</span></h2>
-
-        <p class="section-intro">
-            Great ideas begin with curiosity.
-            Let's explore what technology can make possible.
-        </p>
-    </section>
+</section>
 
 </main>
 
